@@ -1,0 +1,5 @@
+infra/pgdata
+infra/pgdata/**
+infra/nginx.conf
+infra/docker-compose.yml
+.env

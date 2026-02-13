@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AgentExchange API Docs</title>
+  <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5/swagger-ui.css" />
+  <style>
+  body { margin: 0; background: #f8fafc; color: #0f172a; }
+  .swagger-ui { color: #0f172a; }
+  .swagger-ui .topbar { background: #0f172a; }
+  .swagger-ui .topbar .download-url-wrapper input { border-color: #e2e8f0; }
+  .swagger-ui .topbar a { color: #e2e8f0; }
+  .swagger-ui .info .title { color: #0f172a; }
+  .swagger-ui .scheme-container { background: #ffffff; border: 1px solid #e2e8f0; box-shadow: none; }
+  .swagger-ui .opblock { background: #ffffff; border: 1px solid #e2e8f0; box-shadow: none; }
+  .swagger-ui .opblock-summary { background: #f1f5f9; border-bottom: 1px solid #e2e8f0; }
+  .swagger-ui .opblock .opblock-summary-path, 
+  .swagger-ui .opblock .opblock-summary-description { color: #0f172a; }
+  .swagger-ui .opblock-tag { color: #0f172a; }
+  .swagger-ui .opblock-tag:hover { color: #0f172a; }
+  .swagger-ui .btn.authorize { background-color: #16a34a; border-color: #16a34a; color: #fff; }
+  .swagger-ui .btn.authorize svg { fill: #fff; }
+  .swagger-ui .btn { color: #0f172a; }
+  .swagger-ui .opblock-get .opblock-summary-method { background: #3b82f6; }
+  .swagger-ui .opblock-post .opblock-summary-method { background: #10b981; }
+  .swagger-ui .opblock-put .opblock-summary-method { background: #f59e0b; }
+  .swagger-ui .opblock-delete .opblock-summary-method { background: #ef4444; }
+  .swagger-ui .model { color: #0f172a; }
+</style>
+</head>
+<body>
+  <div id="swagger-ui"></div>
+  <script src="https://unpkg.com/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+  <script>
+    window.onload = () => {
+      SwaggerUIBundle({
+        url: '/swagger/openapi.yaml',
+        dom_id: '#swagger-ui',
+        displayRequestDuration: true,
+        defaultModelsExpandDepth: 1,
+        defaultModelExpandDepth: 2,
+        docExpansion: 'list'
+      });
+    };
+  </script>
+</body>
+</html>

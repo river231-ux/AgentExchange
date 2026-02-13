@@ -1,0 +1,9 @@
+.env
+infra/pgdata/
+infra/swagger.htpasswd
+*.log
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
